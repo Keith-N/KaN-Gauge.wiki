@@ -1,5 +1,7 @@
 The gauge can be updated through WiFi through the use of its own AP network, so it does not require use of an existing WiFi network.
 
+Updated bin files can be found in [**Releases**](https://github.com/Keith-N/KaN-Gauge/releases)
+
 **NOTE: Be sure that antenna is connected to the gauge.**
 
 1. Press the left button to cycle through gauges until 'WiFi OTA' gauge is shown.
