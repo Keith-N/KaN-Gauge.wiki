@@ -1,7 +1,7 @@
 Requires
 * UART USB adapter (CP2102 based adapter works)
 * ESP32 Download Tool ([Here](https://www.espressif.com/en/support/download/other-tools))
-* bin files (or single combined bin) ([Here](https://github.com/Keith-N/CAN_Gauge/tree/main/Software/bin))
+* bin files (or single combined bin) ([Here](https://github.com/Keith-N/KaN-Gauge/tree/main/ESP%20bins))
     * bootloader.bin 
     * partitions.bin 
     * app0.bin 
